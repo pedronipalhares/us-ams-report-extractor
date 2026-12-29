@@ -1,0 +1,26 @@
+{
+  "name": "US · AMS report",
+  "hosts": [
+    "marsapi.ams.usda.gov"
+  ],
+  "credentials": [
+    "AMS_API_KEY"
+  ],
+  "steps": [
+    {
+      "name": "us_ams_report",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "AMS_API_KEY"
+      ],
+      "outputs": {
+        "datasets": [
+          "US_AMS_REPORT_2829.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
